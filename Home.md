@@ -4,7 +4,8 @@ Welcome to the T2_468_ASW_Plane wiki!
 [U Mich MDO Lab Plane Design](https://mdolab.engin.umich.edu/wiki/aircraft-design-software)
 
 ## General Plane Design
-Open VSP:
+OpenVSP
+[GMSH](https://gmsh.info/doc/texinfo/gmsh.html#Gmsh-tutorial)
 
 ## Aerodynamics
 Xfoil
